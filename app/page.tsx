@@ -51,7 +51,18 @@ const otherWorks = [
       "당근 Seed Design System을 재구성하고, 다른 디자이너가 실제 화면을 조립할 수 있는지 검증한 프로젝트",
     meta: "Design System · Component QA · Figma · 2026",
     href: "/projects/seed-design",
-  }
+  },
+  {
+    title: "AI Character",
+    description:
+      "두 캐릭터의 성격과 관계를 잡고 짧은 대화 장면을 만들었습니다.",
+    meta: "Character Experiment · 2026",
+    href: "/projects/ai-character",
+    portraits: [
+      { src: "/images/ai-character/김주현.png", name: "김주현" },
+      { src: "/images/ai-character/이준우.png", name: "이준우" },
+    ],
+  },
 ];
 
 export default function Home() {
@@ -168,15 +179,42 @@ export default function Home() {
               <a
                 key={work.title}
                 href={work.href}
-                className="rounded-2xl border border-zinc-200 p-5 transition hover:border-zinc-300 hover:bg-zinc-50"
+                className={`rounded-2xl border border-zinc-200 p-5 transition hover:border-zinc-300 hover:bg-zinc-50 ${
+                  work.portraits
+                    ? "md:col-span-2 md:flex md:items-center md:justify-between md:gap-8"
+                    : ""
+                }`}
               >
-                <p className="mb-3 text-xs text-zinc-500">{work.meta}</p>
+                <div>
+                  <p className="mb-3 text-xs text-zinc-500">{work.meta}</p>
 
-                <h3 className="mb-2 text-lg font-semibold">{work.title}</h3>
+                  <h3 className="mb-2 text-lg font-semibold">{work.title}</h3>
 
-                <p className="text-sm leading-relaxed text-zinc-600">
-                  {work.description}
-                </p>
+                  <p className="text-sm leading-relaxed text-zinc-600">
+                    {work.description}
+                  </p>
+                </div>
+
+                {work.portraits && (
+                  <div className="mt-5 flex md:mt-0 md:shrink-0">
+                    {work.portraits.map((portrait, index) => (
+                      <div
+                        key={portrait.name}
+                        className={`relative h-20 w-20 overflow-hidden rounded-full border-2 border-white bg-zinc-100 sm:h-24 sm:w-24 ${
+                          index > 0 ? "-ml-4" : ""
+                        }`}
+                      >
+                        <Image
+                          src={portrait.src}
+                          alt={`${portrait.name} 프로필`}
+                          fill
+                          sizes="80px"
+                          className="object-cover object-top"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                )}
               </a>
             ))}
           </div>
