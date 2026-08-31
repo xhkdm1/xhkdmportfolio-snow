@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920" />
+  <title>박혜진 · 카카오뱅크 AI Native 서비스 기획자 포트폴리오</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    :root {
+      --bg: #f4f3ee;
+      --ink: #141413;
+      --muted: #6c6b64;
+      --line: #e3e1d7;
+      --yellow: #fee500;
+      --navy: #111110;
+      --white: #fff;
+      --soft: #eeede6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: #d9d7ce;
+      color: var(--ink);
+      font-family: Pretendard, "Apple SD Gothic Neo", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .slide {
+      width: 1920px;
+      height: 1080px;
+      background: var(--bg);
+      position: relative;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+    }
+    .slide.cover, .slide.dark { background: var(--navy); color: #fff; }
+    .pad { padding: 52px 72px 58px; height: 100%; display: flex; flex-direction: column; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 13px; letter-spacing: 0.08em; color: var(--muted); font-weight: 600;
+    }
+    .dark .topbar { color: rgba(255,255,255,.45); }
+    .topbar .dot { color: var(--yellow); margin: 0 8px; }
+    .page-no { font-variant-numeric: tabular-nums; }
+    h1 { font-weight: 720; letter-spacing: -0.045em; line-height: 1.18; }
+    h2 { font-weight: 700; letter-spacing: -0.04em; line-height: 1.22; }
+    p { line-height: 1.55; }
+    .kicker {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 13px; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: #8a6d00;
+    }
+    .kicker::before {
+      content: ""; width: 18px; height: 8px; background: var(--yellow);
+    }
+    .dark .kicker { color: var(--yellow); }
+    .grid { display: grid; gap: 18px; }
+    .card {
+      background: var(--white); border: 1px solid var(--line);
+      border-radius: 22px; padding: 22px 24px;
+    }
+    .dark .card { background: #1c1c1a; border-color: #2c2c28; }
+    .cover .card { color: var(--ink); }
+    .cover .card .muted-on-light { color: var(--muted) !important; }
+    .label { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: var(--muted); text-transform: uppercase; }
+    .dark .label { color: rgba(255,255,255,.4); }
+    .metric { font-size: 40px; font-weight: 750; letter-spacing: -0.05em; }
+    .footer {
+      margin-top: auto; display: flex; justify-content: space-between; align-items: center;
+      padding-top: 16px; font-size: 12px; color: var(--muted); letter-spacing: 0.04em;
+    }
+    .dark .footer { color: rgba(255,255,255,.35); }
+    .img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+    }
+    .img-contain { object-fit: contain; background: #fff; }
+    .phone-wrap {
+      background: #fff; border: 1px solid var(--line); border-radius: 28px;
+      overflow: hidden; height: 100%;
+    }
+    .whyhow {
+      display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 0.12em;
+      padding: 4px 8px; border-radius: 999px; background: var(--yellow); color: #111;
+    }
+    @page { size: 1920px 1080px; margin: 0; }
+    @media print {
+      html, body { background: #fff; }
+      .slide { page-break-after: always; margin: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- COVER (표지 · 10장 산정에서 제외) -->
+<section class="slide cover">
+  <div class="pad" style="padding: 0; position: relative;">
+    <div style="position:absolute; left:0; top:0; bottom:0; width:18px; background:var(--yellow);"></div>
+    <div style="padding: 88px 92px 72px 110px; height:100%; display:flex; flex-direction:column;">
+      <div style="display:flex; justify-content:space-between; color:rgba(255,255,255,.45); font-size:14px; letter-spacing:.16em; font-weight:600;">
+        <span>KAKAOBANK · AI NATIVE SERVICE PLANNER</span>
+        <span>INTERN PORTFOLIO · 2026</span>
+      </div>
+      <div style="margin-top:auto; max-width:1400px;">
+        <p class="kicker">채용연계형 인턴 지원</p>
+        <h1 style="margin-top:22px; font-size:86px;">박혜진</h1>
+        <p style="margin-top:28px; font-size:32px; font-weight:600; letter-spacing:-.03em; color:rgba(255,255,255,.88); max-width:1100px; line-height:1.4;">
+          AI를 답으로 두지 않고,<br/>사용자가 반복하지 않아도 되는 금융 경험을 설계합니다.
+        </p>
+      </div>
+      <div style="margin-top:64px; display:grid; grid-template-columns: 1.4fr 1fr 1fr; gap:28px; border-top:1px solid rgba(255,255,255,.12); padding-top:28px;">
+        <div>
+          <p class="label">Position</p>
+          <p style="margin-top:8px; font-size:20px; font-weight:650;">AI Native 서비스 기획자</p>
+        </div>
+        <div>
+          <p class="label">Education</p>
+          <p style="margin-top:8px; font-size:20px; font-weight:650;">상명대 휴먼AI · 지적재산권</p>
+          <p style="margin-top:6px; color:rgba(255,255,255,.45); font-size:15px;">2026.02 졸업 · GPA 3.93 / 4.5</p>
+        </div>
+        <div>
+          <p class="label">Availability</p>
+          <p style="margin-top:8px; font-size:20px; font-weight:650;">2026.11.02 Full-time 3개월</p>
+          <p style="margin-top:6px; color:rgba(255,255,255,.45); font-size:15px;">학업 병행 없음</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 01 -->
+<section class="slide">
+  <div class="pad">
+    <div class="topbar"><span>HYEJIN PARK <span class="dot">●</span> KAKAOBANK AI NATIVE PLANNER</span><span class="page-no">01 / 10</span></div>
+    <p class="kicker" style="margin-top:28px;">Planning Lens</p>
+    <h2 style="margin-top:14px; font-size:42px; max-width:1500px;">화면을 그리는 기획이 아니라,<br/>정책·예외·운영 루프까지 닫는 기획을 합니다.</h2>
+    <p style="margin-top:18px; font-size:20px; color:var(--muted); max-width:1280px;">
+      카카오뱅크가 공인인증서와 계좌 비밀번호를 없앤 것은 기능 추가가 아니라 “사용자가 안 해도 되는 일”을 설계한 결과라고 봅니다.
+      저도 AI를 붙이기 전에, 사용자가 왜 다시 사람에게 의존하는지부터 정의합니다.
+    </p>
+    <div class="grid" style="grid-template-columns: 1fr 1fr 1fr; margin-top:32px;">
+      <article class="card">
+        <p class="whyhow">WHY</p>
+        <h3 style="margin-top:14px; font-size:22px; letter-spacing:-.03em;">문제를 공급자 언어로 두지 않습니다.</h3>
+        <p style="margin-top:10px; font-size:16px; color:var(--muted);">챗봇이 필요하다는 요청을, 신입이 질문을 망설이고 담당자가 같은 설명을 반복하는 구조로 다시 썼습니다.</p>
+      </article>
+      <article class="card">
+        <p class="whyhow">HOW</p>
+        <h3 style="margin-top:14px; font-size:22px; letter-spacing:-.03em;">화면보다 비즈니스 플로우를 먼저 그립니다.</h3>
+        <p style="margin-top:10px; font-size:16px; color:var(--muted);">답변 실패 이후 누가 확인하고 어떤 문서를 보강할지까지 제품 안에 두었습니다. 정책 조건은 입력한 뒤가 아니라 선택하는 순간에 보이게 했습니다.</p>
+      </article>
+      <article class="card">
+        <p class="whyhow">INSIGHT</p>
+        <h3 style="margin-top:14px; font-size:22px; letter-spacing:-.03em;">확인한 것과 확인하지 못한 것을 나눕니다.</h3>
+        <p style="margin-top:10px; font-size:16px; color:var(--muted);">가설 → 조사/로그 → 설계 판단 → 한계. 숫자가 있어도 과업 성공률을 말하지 못하면 말하지 않습니다.</p>
+      </article>
+    </div>
+    <div class="card" style="margin-top:18px; padding:20px 24px;">
+      <p class="label">이 포트폴리오에 넣은 경험 · 서비스 기획 + AI만</p>
+      <div class="grid" style="grid-template-columns: 1.15fr 0.95fr 0.95fr; margin-top:14px; gap:14px;">
+        <div style="border-left:3px solid var(--yellow); padding-left:14px;">
+          <p style="font-weight:750; font-size:18px;">01 WithBuddy</p>
+          <p style="margin-top:6px; font-size:15px; color:var(--muted);">문서 기반 AI 온보딩. 미답변을 Admin 문서 보강으로 연결한 운영 루프.</p>
+        </div>
+        <div style="border-left:3px solid var(--ink); padding-left:14px;">
+          <p style="font-weight:750; font-size:18px;">02 Artie</p>
+          <p style="margin-top:6px; font-size:15px; color:var(--muted);">취향 키워드 기반 AI 추천. 추천 근거를 사용자가 통제하는 발견 흐름.</p>
+        </div>
+        <div style="border-left:3px solid var(--ink); padding-left:14px;">
+          <p style="font-weight:750; font-size:18px;">03 카카오T 홈</p>
+          <p style="margin-top:6px; font-size:15px; color:var(--muted);">브랜드 인식과 홈 IA의 간극. 익숙한 진입점을 지키며 확장을 탐색.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>표지 제외 10장 · 단순 이력/결과물 나열 없음</span><span>상명대학교 휴먼AI전공 · 지적재산권전공</span></div>
+  </div>
+</section>
+
+<!-- 02 -->
+<section class="slide">
+  <div class="pad">
+    <div class="topbar"><span>PROJECT 01 · WITHBUDDY</span><span class="page-no">02 / 10</span></div>
+    <div style="display:grid; grid-template-columns: 1.05fr 0.95fr; gap:36px; margin-top:28px; flex:1; min-height:0;">
+      <div>
+        <p class="kicker">Why · Problem Reframing</p>
+        <h2 style="margin-top:14px; font-size:40px;">AI가 답하지 못한 질문을,<br/>다음 온보딩의 문서 보강으로 연결했습니다.</h2>
+        <p style="margin-top:16px; font-size:18px; color:var(--muted);">B2B SaaS · AI Agent · 2026.03–07 · Product Designer 1인 / 6인 팀<br/>구름 Builders League 최우수상 · 직접 수행: 인터뷰 설계, User/Buyer 구조화, IA·플로우·정책 화면</p>
+        <div class="grid" style="grid-template-columns:1fr 1fr; margin-top:22px;">
+          <article class="card" style="background:var(--navy); color:#fff; border:0;">
+            <p class="label" style="color:rgba(255,255,255,.45);">신입사원</p>
+            <p style="margin-top:10px; font-size:18px; font-weight:650; line-height:1.45;">사소한 질문을 하기 어렵고, 문서의 맥락이 없으면 다시 사람에게 물었습니다.</p>
+          </article>
+          <article class="card">
+            <p class="label">담당자 · HR/총무/경영지원</p>
+            <p style="margin-top:10px; font-size:18px; font-weight:650; line-height:1.45;">규정·복지·행정 질문에 반복 답하며 본업 흐름이 끊겼습니다.</p>
+          </article>
+        </div>
+        <blockquote style="margin-top:18px; padding:18px 20px; background:var(--soft); border-radius:18px; font-size:17px; font-weight:600; line-height:1.5;">
+          “SOP가 있어도 어떤 내용을 찾기 위해 무슨 SOP를 봐야 하는지 몰라 사수에게 묻게 된다.”
+          <span style="display:block; margin-top:8px; font-size:13px; font-weight:500; color:var(--muted);">신입·실무자 심층 인터뷰</span>
+        </blockquote>
+        <div class="grid" style="grid-template-columns:1fr 1fr 1fr; margin-top:16px; gap:12px;">
+          <div class="card" style="padding:16px 18px;">
+            <p class="label">처음 본 문제</p>
+            <p style="margin-top:8px; font-weight:650;">질문할 곳이 필요하다</p>
+          </div>
+          <div class="card" style="padding:16px 18px;">
+            <p class="label">추가로 확인</p>
+            <p style="margin-top:8px; font-weight:650;">담당자의 반복 비용도 줄여야 한다</p>
+          </div>
+          <div class="card" style="padding:16px 18px; background:var(--yellow); border-color:var(--yellow);">
+            <p class="label" style="color:#6a5600;">최종 과제</p>
+            <p style="margin-top:8px; font-weight:750;">탐색과 반복 설명을 함께 줄이는 구조</p>
+          </div>
+        </div>
+      </div>
+      <div style="border-radius:28px; overflow:hidden; border:1px solid var(--line); background:#dbe7f5;">
+        <img class="img" src="../public/images/withbuddy/withbuddy-thumbnail-v2.png" alt="WithBuddy 제품 개요" />
+      </div>
+    </div>
+    <div class="footer"><span>Role: Product Designer · 신입 필드 인터뷰 직접 설계·진행</span><span>타깃: 50인 이하 중소기업·스타트업</span></div>
+  </div>
+</section>
+
+<!-- 03 -->
+<section class="slide">
+  <div class="pad">
+    <div class="topbar"><span>PROJECT 01 · WITHBUDDY</span><span class="page-no">03 / 10</span></div>
+    <p class="kicker" style="margin-top:24px;">How · Core Loop & Policy</p>
+    <h2 style="margin-top:12px; font-size:36px;">챗봇에서 끝내지 않고, 미답변이 문서가 되는 운영 루프를 설계했습니다.</h2>
+    <ol class="grid" style="grid-template-columns: repeat(6, 1fr); margin-top:22px; list-style:none;">
+      <li class="card" style="padding:16px 18px;"><p class="label">STEP 01</p><p style="margin-top:8px; font-weight:700;">신입 질문</p></li>
+      <li class="card" style="padding:16px 18px;"><p class="label">STEP 02</p><p style="margin-top:8px; font-weight:700;">문서 기반 AI 답변</p></li>
+      <li class="card" style="padding:16px 18px;"><p class="label">STEP 03</p><p style="margin-top:8px; font-weight:700;">답변 불가 / 근거 부족</p></li>
+      <li class="card" style="padding:16px 18px; background:var(--navy); color:#fff; border:0;"><p class="label" style="color:rgba(255,255,255,.4);">STEP 04</p><p style="margin-top:8px; font-weight:700;">Admin에 미답변 축적</p></li>
+      <li class="card" style="padding:16px 18px; background:var(--navy); color:#fff; border:0;"><p class="label" style="color:rgba(255,255,255,.4);">STEP 05</p><p style="margin-top:8px; font-weight:700;">담당자 확인·문서 보강</p></li>
+      <li class="card" style="padding:16px 18px; background:var(--yellow); border-color:var(--yellow);"><p class="label">STEP 06</p><p style="margin-top:8px; font-weight:800;">이후 유사 질문 반영</p></li>
+    </ol>
+    <div class="grid" style="grid-template-columns:1fr 1fr 1fr; margin-top:18px;">
+      <article class="card">
+        <p class="whyhow">DECISION 01</p>
+        <h3 style="margin-top:12px; font-size:20px;">실패를 채팅 밖으로 보내지 않는다</h3>
+        <p style="margin-top:10px; font-size:15px; color:var(--muted);"><b>문제</b> AI가 답하지 못한 질문을 채팅에서 끝내면 담당자가 부족한 정보를 볼 수 없음.<br/><b>판단</b> 누가 확인하고 보완할지까지 제품 안에 있어야 함.<br/><b>설계</b> 신입=MyBuddy, 담당자=Admin. 두 화면을 하나의 루프로 연결.</p>
+      </article>
+      <article class="card">
+        <p class="whyhow">DECISION 02</p>
+        <h3 style="margin-top:12px; font-size:20px;">지켜야 할 것은 Modal이 아니라 입력 목적</h3>
+        <p style="margin-top:10px; font-size:15px; color:var(--muted);"><b>As-is</b> 업로드 후 별도 Modal에서 부가정보 입력.<br/><b>확인</b> 개발 검토에서 흐름이 끊기고 구현이 복잡해질 수 있음.<br/><b>To-be</b> 파일 아래 Inline 입력. 필수 정보는 유지하고 화면 방식만 바꿈.</p>
+      </article>
+      <article class="card">
+        <p class="whyhow">DECISION 03</p>
+        <h3 style="margin-top:12px; font-size:20px;">정책은 행동한 뒤가 아니라 선택하는 순간에</h3>
+        <p style="margin-top:10px; font-size:15px; color:var(--muted);"><b>비교</b> Hover/지연 Tooltip, Click Toast, 상시 안내.<br/><b>판단</b> 입사일처럼 입력 전 알아야 하는 조건은 선택 순간에 보여야 함.<br/><b>최종</b> 캘린더 아래 가능 기간 상시 표시, 경계 월 비활성, 필드 즉시 검증.</p>
+      </article>
+    </div>
+    <div class="footer"><span>비즈니스 플로우 · 정책 설계 · 프로세스 기반 화면 설계</span><span>AI / RAG 구현은 팀 공동. 기획은 실패 이후의 운영 책임을 제품에 넣는 일</span></div>
+  </div>
+</section>
+
+<!-- 04 -->
+<section class="slide">
+  <div class="pad">
+    <div class="topbar"><span>PROJECT 01 · WITHBUDDY</span><span class="page-no">04 / 10</span></div>
+    <p class="kicker" style="margin-top:22px;">Insight · Open Test & Limits</p>
+    <h2 style="margin-top:12px; font-size:36px;">사용 의향은 높았지만, 다시 사람을 찾게 되는 지점이 남았습니다.</h2>
+    <p style="margin-top:10px; font-size:17px; color:var(--muted);">2026.07.04–09 · 제한적 오픈테스트 13명(관리자 화면 10명) · 사용 로그 분석. 실제 조직의 온보딩 기간 전체를 검증한 결과는 아닙니다.</p>
+    <div class="grid" style="grid-template-columns: repeat(4, 1fr); margin-top:22px;">
+      <article class="card"><p class="metric">8.4</p><p class="label" style="margin-top:8px;">사용 의향 / 10</p></article>
+      <article class="card"><p class="metric">7.4</p><p class="label" style="margin-top:8px;">답변 이해·신뢰 / 10</p></article>
+      <article class="card"><p class="metric">7.9</p><p class="label" style="margin-top:8px;">관리자 기능 이해·유용 / 10</p></article>
+      <article class="card" style="background:var(--navy); color:#fff; border:0;"><p class="metric">~25%</p><p class="label" style="margin-top:8px; color:rgba(255,255,255,.45);">응답 실패 로그 · no_result / out_of_scope</p></article>
+    </div>
+    <div class="grid" style="grid-template-columns:1fr 1fr; margin-top:16px;">
+      <div class="grid" style="grid-template-columns:1fr 1fr; gap:12px;">
+        <article class="card" style="padding:16px 18px;"><p class="label">확인 01</p><p style="margin-top:8px; font-weight:700; font-size:16px;">같은 의도도 표현이 다르면 답이 달라짐</p><p style="margin-top:6px; font-size:14px; color:var(--muted);">실제 사용자 표현 기준 동의어·회귀 테스트 보강</p></article>
+        <article class="card" style="padding:16px 18px;"><p class="label">확인 02</p><p style="margin-top:8px; font-weight:700; font-size:16px;">복합 질문에서 일부 정보 누락</p><p style="margin-top:6px; font-size:14px; color:var(--muted);">하위 의도 분리, 누락 문서 범위 확인</p></article>
+        <article class="card" style="padding:16px 18px;"><p class="label">확인 03</p><p style="margin-top:8px; font-weight:700; font-size:16px;">민감정보 거절 이유·문의 경로 부족</p><p style="margin-top:6px; font-size:14px; color:var(--muted);">거절 이유와 안전한 문의 경로를 함께 안내</p></article>
+        <article class="card" style="padding:16px 18px;"><p class="label">확인 04</p><p style="margin-top:8px; font-weight:700; font-size:16px;">계정 생성 직후 성공 여부 확인 어려움</p><p style="margin-top:6px; font-size:14px; color:var(--muted);">생성 결과를 즉시 보여주는 피드백 필요</p></article>
+      </div>
+      <div class="grid" style="gap:12px;">
+        <article class="card" style="background:var(--navy); color:#fff; border:0;">
+          <p class="label" style="color:rgba(255,255,255,.4);">팀 공동 성과 · 내가 구현하지 않은 숫자</p>
+          <p style="margin-top:10px; font-size:18px; font-weight:650; line-height:1.45;">AI 정답률 64%→98% · 평균 응답 0.7초 · 연산 비용 70% 절감 · Prompt Attack 8종 방어. 기획 기여는 이 숫자를 만드는 모델이 아니라, 실패를 운영 가능한 상태로 남기는 구조를 설계한 것입니다.</p>
+        </article>
+        <article class="card" style="background:var(--yellow); border-color:var(--yellow);">
+          <p class="label">아직 확인하지 못한 것</p>
+          <p style="margin-top:10px; font-size:17px; font-weight:650; line-height:1.45;">실제 기업에서 담당자 직접 응대가 줄었는지, 문서 보강이 지속되는지, 유사 질문의 미답변 비율이 감소하는지는 확인하지 못했습니다.</p>
+        </article>
+      </div>
+    </div>
+    <div class="footer"><span>가설 → 로그 추출 → 실패 유형 분류 → 다음 설계 과제</span><span>제한된 테스트의 한계를 결과에 포함</span></div>
+  </div>
+</section>
+
+<!-- 05 -->
+<section class="slide">
+  <div class="pad">
+    <div class="topbar"><span>PROJECT 02 · ARTIE</span><span class="page-no">05 / 10</span></div>
+    <div style="display:grid; grid-template-columns: 1.05fr 0.95fr; gap:36px; margin-top:26px; flex:1; min-height:0;">
+      <div>
+        <p class="kicker">Why · AI Recommendation</p>
+        <h2 style="margin-top:14px; font-size:38px;">추천을 ‘맞히는 마법’이 아니라,<br/>취향을 확인하고 탐색하는 도구로 설계했습니다.</h2>
+        <p style="margin-top:16px; font-size:18px; color:var(--muted);">AI 전시 추천 플랫폼 · 2025.07–08 · Team Lead · Product Design · 5인<br/>직접 수행: 서비스 기획 · IA · 핵심 플로우 · UX/UI · 프로토타입</p>
+        <p style="margin-top:18px; font-size:18px; line-height:1.55;">전시는 취향이 강한 도메인입니다. 많이 보여주는 홈보다, <b>왜 이 전시가 앞에 있는지</b>를 사용자가 읽고 고칠 수 있어야 한다고 봤습니다. 그래서 추천 결과보다 취향 키워드를 먼저 확인하는 흐름으로 시작했습니다.</p>
+        <div class="grid" style="grid-template-columns:1fr 1fr; margin-top:20px;">
+          <article class="card" style="border-top:4px solid #e11d48;">
+            <p class="label" style="color:#e11d48;">확정 · 조사 기록이 있는 범위</p>
+            <p style="margin-top:10px; font-weight:750; font-size:20px;">Viewer · Creator</p>
+            <p style="margin-top:8px; font-size:15px; color:var(--muted);">관람자의 전시 발견, 창작자의 공간 탐색. 원본 응답 수치가 불완전해 정량 수치는 이 장표에서 제외했습니다.</p>
+          </article>
+          <article class="card" style="border-top:4px solid #d97706;">
+            <p class="label" style="color:#d97706;">기획/제안 · 구조를 위해 확장</p>
+            <p style="margin-top:10px; font-weight:750; font-size:20px;">Space Operator · Admin</p>
+            <p style="margin-top:8px; font-size:15px; color:var(--muted);">운영자 검증이 충분한 요구라기보다, 전시와 공간을 한 서비스에서 연결하기 위해 설계한 운영 범위입니다.</p>
+          </article>
+        </div>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:14px; min-height:0;">
+        <div style="flex:1; border-radius:24px; overflow:hidden; border:1px solid var(--line); background:#fff;">
+          <img class="img" src="../public/images/artie/home-final.png" alt="Artie 홈 · 일반 탐색과 취향 추천" style="object-position:top;" />
+        </div>
+        <p style="font-size:14px; color:var(--muted);">일반 전시 탐색과 취향 기반 추천을 한 홈에서 확인하도록 구성했습니다.</p>
+      </div>
+    </div>
+    <div class="footer"><span>서비스 기획 · AI 개인화 · 범위의 근거를 구분</span><span>멋쟁이사자처럼 중앙 해커톤 · 팀 리드</span></div>
+  </div>
+</section>
+
+<!-- 06 -->
+<section class="slide">
+  <div class="pad">
+    <div class="topbar"><span>PROJECT 02 · ARTIE</span><span class="page-no">06 / 10</span></div>
+    <p class="kicker" style="margin-top:22px;">How · Product Flows</p>
+    <h2 style="margin-top:12px; font-size:34px;">관람자와 창작자의 과업이 다르므로, 추천과 비교를 같은 패턴으로 만들지 않았습니다.</h2>
+    <div class="grid" style="grid-template-columns: 1.15fr 0.85fr; margin-top:22px; flex:1; min-height:0;">
+      <article class="card" style="padding:22px;">
+        <p class="label" style="color:#e11d48;">Viewer Flow</p>
+        <p style="margin-top:8px; font-size:22px; font-weight:750;">취향 키워드 → 추천 결과 → 전시 상세</p>
+        <p style="margin-top:8px; font-size:15px; color:var(--muted);">추천의 출발점을 숨기지 않습니다. 키워드와 전시 태그를 함께 보여 사용자가 추천을 읽고 수정할 수 있게 했습니다.</p>
+        <div class="grid" style="grid-template-columns:1fr 1fr; margin-top:14px; height:430px;">
+          <div style="border-radius:16px; overflow:hidden; border:1px solid var(--line); background:#fafafa;">
+            <img class="img img-contain" src="../public/images/artie/viewer-taste.png" alt="취향 키워드 확인" />
+          </div>
+          <div style="border-radius:16px; overflow:hidden; border:1px solid var(--line); background:#fafafa;">
+            <img class="img img-contain" src="../public/images/artie/viewer-results.png" alt="추천 결과" />
+          </div>
+        </div>
+      </article>
+      <article class="card" style="padding:22px;">
+        <p class="label" style="color:#2563eb;">Creator Flow</p>
+        <p style="margin-top:8px; font-size:22px; font-weight:750;">조건 설정 → 후보 비교 → 상세 → 예약 검토</p>
+        <p style="margin-top:8px; font-size:15px; color:var(--muted);">창작자에게 필요한 것은 추천보다 비교입니다. 기간·지역·공간 조건을 먼저 구조화하고, 지도와 후보 카드를 나란히 두었습니다.</p>
+        <div style="margin-top:14px; height:430px; border-radius:16px; overflow:hidden; border:1px solid var(--line); background:#fafafa;">
+          <img class="img img-contain" src="../public/images/artie/creator-results.png" alt="공간 후보 비교" />
+        </div>
+      </article>
+    </div>
+    <div class="footer"><span>역할이 다르면 정보구조도 다르게 · 추천 근거를 사용자에게 노출</span><span>운영자·Admin은 검증 깊이가 같지 않음을 명시</span></div>
+  </div>
+</section>
+
+<!-- 07 -->
+<section class="slide">
+  <div class="pad">
+    <div class="topbar"><span>PROJECT 03 · KAKAO T HOME IA</span><span class="page-no">07 / 10</span></div>
+    <p class="kicker" style="margin-top:22px;">Why · Brand Perception vs Home Structure</p>
+    <h2 style="margin-top:12px; font-size:36px;">리뷰만으로 원인을 확정하지 않고,<br/>‘택시 앱’으로 학습된 인식과 홈 구조 선호를 확인했습니다.</h2>
+    <p style="margin-top:12px; font-size:17px; color:var(--muted);">Mobile UX · IA Exploration · Product Designer 3인 공동 리서치·설계 · Play Store 리뷰 100건 · 사용자 조사 15명</p>
+    <div class="grid" style="grid-template-columns: 0.9fr 1.1fr; margin-top:22px;">
+      <div class="grid" style="gap:14px;">
+        <article class="card" style="background:var(--yellow); border-color:var(--yellow);">
+          <p class="label">브랜드 인식</p>
+          <p class="metric" style="margin-top:8px;">7 / 9</p>
+          <p style="margin-top:8px; font-size:17px; font-weight:650;">‘카카오T를 한 단어로’ → 택시 7, 이동 2</p>
+        </article>
+        <article class="card" style="background:var(--navy); color:#fff; border:0;">
+          <p class="label" style="color:rgba(255,255,255,.4);">시나리오 문항 응답자</p>
+          <p class="metric" style="margin-top:8px;">6 / 6</p>
+          <p style="margin-top:8px; font-size:17px; font-weight:650;">‘물건보낼 때’ 탭이 열린 상황에서도 전원 ‘이동할 때’로 바꾼 뒤 택시 선택. 실제 행동 관찰이 아닌 설문 시나리오입니다.</p>
+        </article>
+      </div>
+      <div class="grid" style="grid-template-columns:1fr 1fr; gap:14px;">
+        <article class="card">
+          <p class="label">리뷰 100건에서 본 것</p>
+          <p style="margin-top:12px; font-size:28px; font-weight:750; letter-spacing:-.04em;">UI 복잡 9% · 광고 7%</p>
+          <p style="margin-top:10px; font-size:15px; color:var(--muted);">불만의 존재를 확인했을 뿐, 리뷰만으로 홈을 바꿔야 할 원인을 확정하지 않았습니다.</p>
+        </article>
+        <article class="card">
+          <p class="label">홈 구조 선호</p>
+          <p style="margin-top:12px; font-size:28px; font-weight:750; letter-spacing:-.04em;">E안 4 / 9</p>
+          <p style="margin-top:10px; font-size:15px; color:var(--muted);">5×3 배열이 가장 많았습니다. 한 응답자는 이유로 ‘익숙함’을 들었습니다.</p>
+        </article>
+        <article class="card" style="grid-column:1 / -1; background:var(--soft); border:0;">
+          <p class="label">Design Challenge</p>
+          <p style="margin-top:10px; font-size:22px; font-weight:750; line-height:1.4;">다양한 이동 서비스를 함께 보여주더라도, 택시 진입점의 위치와 예측 가능성은 유지해야 한다고 판단했습니다.</p>
+          <p style="margin-top:10px; font-size:15px; color:var(--muted);">카카오뱅크 홈도 같습니다. 새 기능을 넣는 일이 익숙한 과업의 진입점을 숨기면, 확장은 복잡함으로 읽힙니다.</p>
+        </article>
+      </div>
+    </div>
+    <div class="footer"><span>가설: 서비스가 늘수록 홈은 플랫폼처럼 보여야 한다 → 조사 후 기각에 가깝게 수정</span><span>AI홈팀 업무와 직접 맞닿는 질문</span></div>
+  </div>
+</section>
+
+<!-- 08 -->
+<section class="slide">
+  <div class="pad">
+    <div class="topbar"><span>PROJECT 03 · KAKAO T HOME IA</span><span class="page-no">08 / 10</span></div>
+    <p class="kicker" style="margin-top:20px;">How · Three Directions → One Refined Screen</p>
+    <h2 style="margin-top:10px; font-size:32px;">하나의 답을 정하지 않고, 기존 구조를 유지하는 정도를 세 방향으로 비교했습니다.</h2>
+    <div class="grid" style="grid-template-columns:1fr 1fr 1fr; margin-top:18px; height:620px;">
+      <article class="card" style="padding:0; overflow:hidden; display:flex; flex-direction:column;">
+        <div style="flex:1; background:#f0f2f5; min-height:0;"><img class="img img-contain" src="../public/images/kakaot/direction-01.png" alt="1안 기존 구조 유지" /></div>
+        <div style="padding:16px 18px;">
+          <p class="label">Direction 01</p>
+          <p style="margin-top:6px; font-weight:750;">기존 구조 유지</p>
+          <p style="margin-top:6px; font-size:14px; color:var(--muted);">택시 위치와 서비스 배치를 거의 유지. 세 안 중 기존 홈과 가장 유사.</p>
+        </div>
+      </article>
+      <article class="card" style="padding:0; overflow:hidden; display:flex; flex-direction:column; outline:2px solid var(--ink);">
+        <div style="flex:1; background:#f0f2f5; min-height:0;"><img class="img img-contain" src="../public/images/kakaot/direction-02.png" alt="2안 프로모션 재배치" /></div>
+        <div style="padding:16px 18px;">
+          <p class="label">Direction 02</p>
+          <p style="margin-top:6px; font-weight:750;">프로모션 재배치</p>
+          <p style="margin-top:6px; font-size:14px; color:var(--muted);">서비스 영역과 프로모션의 비중을 조정. 이후 3D 아이콘을 채택.</p>
+        </div>
+      </article>
+      <article class="card" style="padding:0; overflow:hidden; display:flex; flex-direction:column; outline:2px solid var(--ink);">
+        <div style="flex:1; background:#f0f2f5; min-height:0;"><img class="img img-contain" src="../public/images/kakaot/direction-03.png" alt="3안 홈 구조 재구성" /></div>
+        <div style="padding:16px 18px;">
+          <p class="label">Direction 03</p>
+          <p style="margin-top:6px; font-weight:750;">홈 구조 재구성</p>
+          <p style="margin-top:6px; font-size:14px; color:var(--muted);">탭과 서비스 배열을 함께 재구성. 연한 배경을 이후 결합안에 사용.</p>
+        </div>
+      </article>
+    </div>
+    <div class="grid" style="grid-template-columns: 1.4fr 1fr; margin-top:14px; gap:14px;">
+      <article class="card" style="padding:16px 20px; background:var(--navy); color:#fff; border:0;">
+        <p style="font-size:16px; font-weight:650; line-height:1.45;">피드백 반영: 2안의 3D 아이콘 + 3안의 연한 배경 결합 → 프로모션을 오른쪽으로 분리 → 기존 카카오T 띠 배너 표현으로 재구성. 사용자 과업 테스트를 진행하지 않아 최종안으로 확정하지 않았습니다.</p>
+      </article>
+      <article class="card" style="padding:16px 20px;">
+        <p class="label">확인하지 못한 것</p>
+        <p style="margin-top:6px; font-size:15px; color:var(--muted);">실제 택시 탐색 시간 · 다른 서비스 발견률 · 과업 성공률 · 프로모션 성과</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 09 -->
+<section class="slide">
+  <div class="pad">
+    <div class="topbar"><span>HOW I PLAN</span><span class="page-no">09 / 10</span></div>
+    <p class="kicker" style="margin-top:24px;">Hypothesis → Evidence → Decision → Limits</p>
+    <h2 style="margin-top:12px; font-size:38px;">기획 판단은 답을 고르는 일이 아니라,<br/>지금 어디까지 말할 수 있는지를 나누는 일입니다.</h2>
+    <div class="grid" style="grid-template-columns:1fr 1fr 1fr 1fr; margin-top:28px;">
+      <article class="card">
+        <p class="metric" style="font-size:28px;">01 가설</p>
+        <p style="margin-top:12px; font-size:16px; color:var(--muted); line-height:1.5;">WithBuddy: 질문할 곳만 만들면 된다.<br/>카카오T: 서비스를 많이 보여주면 플랫폼이 된다.</p>
+      </article>
+      <article class="card">
+        <p class="metric" style="font-size:28px;">02 데이터</p>
+        <p style="margin-top:12px; font-size:16px; color:var(--muted); line-height:1.5;">필드 인터뷰 · 리뷰 100건 · 설문 15명 · 오픈테스트 13명 로그. 리뷰 비율만으로 원인을 단정하지 않음.</p>
+      </article>
+      <article class="card">
+        <p class="metric" style="font-size:28px;">03 판단</p>
+        <p style="margin-top:12px; font-size:16px; color:var(--muted); line-height:1.5;">문제를 Buyer까지 넓힘. 택시 진입점의 예측 가능성을 유지. 정책은 선택 순간에 노출.</p>
+      </article>
+      <article class="card" style="background:var(--yellow); border-color:var(--yellow);">
+        <p class="metric" style="font-size:28px;">04 한계</p>
+        <p style="margin-top:12px; font-size:16px; line-height:1.5;">장기 운영 효과, 과업 성공률, 실제 응대 감소는 아직 모름. 모르는 것을 다음 실험 설계로 남김.</p>
+      </article>
+    </div>
+    <div class="grid" style="grid-template-columns:1.2fr 0.8fr; margin-top:18px;">
+      <article class="card">
+        <p class="label">카카오뱅크 JD에 맞춘 실행 방식</p>
+        <div class="grid" style="grid-template-columns:1fr 1fr; margin-top:14px; gap:12px;">
+          <p style="font-size:16px; line-height:1.55;"><b>모바일 앱 기획</b><br/>홈 IA, 상태·예외 화면, 첫 질문 부담을 낮추는 Quick Tap.</p>
+          <p style="font-size:16px; line-height:1.55;"><b>비즈니스 플로우·정책</b><br/>입사일 제약, 계정 상태, 민감정보 거절 안내를 화면 조건으로 번역.</p>
+          <p style="font-size:16px; line-height:1.55;"><b>프로세스 기반 화면</b><br/>Screen ID · Annotation · Validation을 개발 전달 기준에 포함.</p>
+          <p style="font-size:16px; line-height:1.55;"><b>데이터 분석·운영</b><br/>실패 로그를 문서 보강 후보로 바꾸고, 확인/미확인을 운영 지표로 구분.</p>
+        </div>
+      </article>
+      <article class="card" style="background:var(--navy); color:#fff; border:0;">
+        <p class="label" style="color:rgba(255,255,255,.4);">툴</p>
+        <p style="margin-top:14px; font-size:18px; font-weight:650; line-height:1.6;">Figma · Excel · PPT<br/>ChatGPT · Claude · Codex<br/>Next.js · GitHub · Notion · Jira</p>
+        <p style="margin-top:16px; font-size:15px; color:rgba(255,255,255,.55);">서비스경험디자인기사 필기 합격 · TOEIC 765 · Speaking 160</p>
+      </article>
+    </div>
+    <div class="footer"><span>정답이 없는 문제일수록, 판단의 경계를 문서에 남깁니다.</span><span>해커톤·팀 리드 · 스타트업형 6인 제품 팀</span></div>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="slide cover">
+  <div class="pad">
+    <div class="topbar"><span>KAKAOBANK · NEXT 3 MONTHS</span><span class="page-no">10 / 10</span></div>
+    <p class="kicker" style="margin-top:28px;">Why Kakao Bank</p>
+    <h2 style="margin-top:14px; font-size:40px; color:#fff;">AI홈·수신·고객인증 어디든,<br/>익숙한 과업의 진입점을 지키면서 새 경험을 얹는 일을 하고 싶습니다.</h2>
+    <div class="grid" style="grid-template-columns:1fr 1fr 1fr; margin-top:28px;">
+      <article class="card">
+        <p class="whyhow">AI홈팀</p>
+        <h3 style="margin-top:14px; font-size:22px; color:var(--ink);">홈은 발견의 면이자, 습관의 면입니다.</h3>
+        <p class="muted-on-light" style="margin-top:10px; font-size:16px;">카카오T에서 본 것처럼, 새 서비스를 많이 보여준다고 플랫폼이 되지 않습니다. AI 추천·개인화가 들어가도 사용자가 “지금 할 일”을 예측할 수 있어야 합니다.</p>
+      </article>
+      <article class="card">
+        <p class="whyhow">수신서비스팀</p>
+        <h3 style="margin-top:14px; font-size:22px; color:var(--ink);">정책은 카피 뒤에 있지 않습니다.</h3>
+        <p class="muted-on-light" style="margin-top:10px; font-size:16px;">입사일 제약을 선택 순간에 노출한 것처럼, 금리·한도·예외는 입력한 뒤 에러로 알려주는 대신 결정하는 순간에 보여야 한다고 봅니다.</p>
+      </article>
+      <article class="card">
+        <p class="whyhow">고객인증서비스팀</p>
+        <h3 style="margin-top:14px; font-size:22px; color:var(--ink);">인증은 통과가 아니라 안심입니다.</h3>
+        <p class="muted-on-light" style="margin-top:10px; font-size:16px;">민감정보를 거절만 하지 않고 이유와 다음 경로를 안내한 경험처럼, 실패 상태를 방치하지 않는 인증 플로우를 설계하고 싶습니다.</p>
+      </article>
+    </div>
+    <div class="card" style="margin-top:18px;">
+      <p style="font-size:20px; font-weight:650; line-height:1.5; color:var(--ink);">3개월 동안 도메인을 빠르게 흡수하고, 화면 하나가 아니라 <span style="background:var(--yellow); padding:0 6px; border-radius:6px;">플로우·정책·데이터 한계</span>를 같이 들고 가겠습니다. 경험이 부족한 지점은 숨기지 않고, 가설과 검증 계획으로 채우겠습니다.</p>
+    </div>
+    <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:flex-end; padding-top:24px; border-top:1px solid rgba(255,255,255,.12);">
+      <div>
+        <p style="font-size:28px; font-weight:750;">박혜진</p>
+        <p style="margin-top:8px; color:rgba(255,255,255,.5);">xhkdm1116@naver.com · xhkdm1116@gmail.com</p>
+      </div>
+      <div style="text-align:right; color:rgba(255,255,255,.5); font-size:15px;">
+        상명대학교 서울캠퍼스 · 2026.02 졸업<br/>
+        근무 시작일 2026.11.02 · 학업 병행 없음
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
