@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>박혜진 · 카카오뱅크 AI Native 서비스 기획자 포트폴리오</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    :root {
+      --ink: #0c0c0c;
+      --mute: #5c5c5c;
+      --line: #e8e8e8;
+      --bg: #f3f3f1;
+      --w: #fff;
+      --y: #ffe500;
+      --wb: #1f6feb;
+      --ar: #e11d48;
+      --kt: #111;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { background: #ccc; font-family: Pretendard, "Apple SD Gothic Neo", sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+    .s { width: 1920px; height: 1080px; overflow: hidden; position: relative; background: var(--w); page-break-after: always; break-after: page; }
+    @page { size: 1920px 1080px; margin: 0; }
+    img { display: block; max-width: 100%; }
+    .spine { position: absolute; left: 0; top: 0; bottom: 0; width: 14px; }
+    .meta { display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-weight: 700; letter-spacing: .12em; color: #8a8a8a; }
+    .pg { font-variant-numeric: tabular-nums; letter-spacing: .06em; }
+    .stages { display: flex; gap: 0; }
+    .stages b { min-width: 88px; text-align: center; font-size: 13px; font-weight: 800; letter-spacing: .08em; padding: 8px 0; border: 1.5px solid var(--ink); }
+    .stages b.on { background: var(--ink); color: #fff; }
+    .stages b + b { border-left: 0; }
+    .mine { background: var(--ink); color: #fff; padding: 28px 26px 24px; }
+    .mine .tag { display: inline-block; background: var(--y); color: #111; font-size: 12px; font-weight: 900; letter-spacing: .14em; padding: 5px 8px; }
+    .mine h3 { margin-top: 14px; font-size: 28px; letter-spacing: -.04em; }
+    .mine ul { margin-top: 16px; list-style: none; }
+    .mine li { font-size: 15px; line-height: 1.55; padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+    .mine .not { margin-top: 18px; color: rgba(255,255,255,.45); font-size: 13px; line-height: 1.55; }
+    .h-xl { font-size: 44px; font-weight: 800; letter-spacing: -.045em; line-height: 1.2; }
+    .h-lg { font-size: 34px; font-weight: 800; letter-spacing: -.04em; line-height: 1.22; }
+    .body { font-size: 18px; line-height: 1.55; color: var(--mute); }
+    .shot { background: #eef1f5; overflow: hidden; }
+    .shot img { width: 100%; height: 100%; object-fit: cover; }
+    .shot.contain img { object-fit: contain; object-position: top; }
+    .k { font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .num { font-size: 56px; font-weight: 800; letter-spacing: -.06em; line-height: 1; }
+    .pipe { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+    .pipe .st { padding: 16px 14px 14px; min-height: 118px; }
+    .pipe .n { font-size: 11px; font-weight: 800; letter-spacing: .14em; opacity: .5; }
+    .pipe .t { margin-top: 8px; font-size: 16px; font-weight: 800; letter-spacing: -.02em; line-height: 1.3; }
+    .row { display: grid; gap: 16px; }
+    .split { display: grid; gap: 0; height: 100%; }
+    .chip { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 800; letter-spacing: .08em; }
+  </style>
+</head>
+<body>
+
+<!-- COVER -->
+<section class="s" style="background:#0c0c0c; color:#fff; display:grid; grid-template-columns: 680px 1240px;">
+  <div style="height:1080px; padding: 64px 52px 48px; display:flex; flex-direction:column;">
+    <p class="k" style="color:var(--y);">KAKAOBANK · AI NATIVE PLANNER</p>
+    <h1 style="margin-top:40px; font-size:92px; letter-spacing:-.06em; line-height:.92;">박혜진</h1>
+    <p style="margin-top:28px; font-size:26px; font-weight:650; letter-spacing:-.03em; line-height:1.4;">AI를 답으로 두지 않고<br>사용자가 반복하지 않아도 되는<br>경험을 설계합니다.</p>
+    <p style="margin-top:auto; font-size:16px; font-weight:700; letter-spacing:.16em; color:rgba(255,255,255,.4);">채용연계형 인턴 · 2026</p>
+    <div style="margin-top:22px; display:grid; grid-template-columns:1fr 1fr; gap:18px; border-top:1px solid rgba(255,255,255,.14); padding-top:22px;">
+      <div><p class="k" style="color:rgba(255,255,255,.35);">EDU</p><p style="margin-top:8px; font-size:16px; font-weight:700; line-height:1.45;">상명대 휴먼AI · 지적재산권<br><span style="color:rgba(255,255,255,.45); font-weight:500;">2026.02 졸업 · GPA 3.93</span></p></div>
+      <div><p class="k" style="color:rgba(255,255,255,.35);">WORK</p><p style="margin-top:8px; font-size:16px; font-weight:700; line-height:1.45;">2026.11.02 Full-time 3개월<br><span style="color:rgba(255,255,255,.45); font-weight:500;">학업 병행 없음</span></p></div>
+    </div>
+  </div>
+  <div style="height:1080px; display:flex; flex-direction:column;">
+    <div style="position:relative; height:360px; overflow:hidden; border-left:1px solid #222;">
+      <img src="../public/images/withbuddy/01-product-overview.png" alt="" style="width:1240px; height:360px; object-fit:cover; object-position:center 18%;">
+      <div style="position:absolute; left:24px; bottom:18px; background:var(--y); color:#111; font-weight:900; font-size:14px; letter-spacing:.08em; padding:8px 12px;">01 WITHBUDDY · 내가 설계한 신입 화면</div>
+    </div>
+    <div style="position:relative; height:360px; overflow:hidden; border-left:1px solid #222; border-top:1px solid #222;">
+      <img src="../public/images/artie/home-final.png" alt="" style="width:1240px; height:360px; object-fit:cover; object-position:top;">
+      <div style="position:absolute; left:24px; bottom:18px; background:#fff; color:#111; font-weight:900; font-size:14px; letter-spacing:.08em; padding:8px 12px;">02 ARTIE · 팀장 · 추천 홈 설계</div>
+    </div>
+    <div style="position:relative; height:360px; overflow:hidden; border-left:1px solid #222; border-top:1px solid #222; background:#111;">
+      <img src="../public/images/kakaot/direction-02.png" alt="" style="width:1240px; height:360px; object-fit:cover; object-position:center top;">
+      <div style="position:absolute; left:24px; bottom:18px; background:var(--y); color:#111; font-weight:900; font-size:14px; letter-spacing:.08em; padding:8px 12px;">03 카카오T 홈 · 공동 리서치 · IA</div>
+    </div>
+  </div>
+</section>
+
+<!-- 01 INDEX -->
+<section class="s">
+  <div class="spine" style="background:var(--y);"></div>
+  <div style="padding: 44px 56px 40px 48px; height:100%; display:flex; flex-direction:column;">
+    <div class="meta"><span>HYEJIN PARK · PORTFOLIO MAP</span><span class="pg">01 / 09</span></div>
+    <div style="display:flex; justify-content:space-between; align-items:end; margin-top:22px;">
+      <h2 class="h-xl" style="max-width:1200px;">세 프로젝트만 넣었습니다.<br>각각 <span style="background:var(--y); padding:0 8px;">내가 한 일 → 목표 → 과정 → 개선 → 결과</span> 순입니다.</h2>
+      <p class="body" style="width:420px; font-size:16px;">배민·디자인시스템·팬덤 프로젝트는 뺐습니다. 평가 기준인 서비스 기획과 AI에 해당하는 경험만 압축했습니다.</p>
+    </div>
+    <div style="margin-top:28px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px; flex:1; min-height:0;">
+      <article style="display:flex; flex-direction:column; border:1.5px solid #111;">
+        <div class="shot" style="height:250px;"><img src="../public/images/withbuddy/withbuddy-thumbnail-v2.png" alt=""></div>
+        <div style="padding:20px 22px 18px; display:flex; flex-direction:column; flex:1; background:#fff;">
+          <p class="k" style="color:var(--wb);">PROJECT 01 · AI PRODUCT</p>
+          <h3 style="margin-top:8px; font-size:28px; letter-spacing:-.04em;">WithBuddy</h3>
+          <p style="margin-top:10px; font-size:15px; color:var(--mute); line-height:1.5;">문서 기반 AI가 신입 질문을 받고, 실패한 질문은 Admin 문서 보강으로 연결.</p>
+          <div style="margin-top:auto; padding-top:14px;">
+            <p style="font-size:12px; font-weight:800; letter-spacing:.1em; background:#111; color:#fff; display:inline-block; padding:4px 8px;">내가 한 일</p>
+            <p style="margin-top:10px; font-size:15px; font-weight:700; line-height:1.45;">인터뷰 설계 · User/Buyer 구조화 · MyBuddy/Admin 화면·정책 · WDS/QA</p>
+          </div>
+        </div>
+      </article>
+      <article style="display:flex; flex-direction:column; border:1.5px solid #111;">
+        <div class="shot" style="height:250px;"><img src="../public/images/artie/home-final.png" alt="" style="object-position:top;"></div>
+        <div style="padding:20px 22px 18px; display:flex; flex-direction:column; flex:1;">
+          <p class="k" style="color:var(--ar);">PROJECT 02 · AI RECOMMEND</p>
+          <h3 style="margin-top:8px; font-size:28px; letter-spacing:-.04em;">Artie</h3>
+          <p style="margin-top:10px; font-size:15px; color:var(--mute); line-height:1.5;">취향 키워드를 먼저 보여 추천 근거를 사용자가 통제하는 전시 발견.</p>
+          <div style="margin-top:auto; padding-top:14px;">
+            <p style="font-size:12px; font-weight:800; letter-spacing:.1em; background:#111; color:#fff; display:inline-block; padding:4px 8px;">내가 한 일</p>
+            <p style="margin-top:10px; font-size:15px; font-weight:700; line-height:1.45;">팀장 · 서비스 기획 · IA · Viewer/Creator 핵심 플로우 · UX/UI</p>
+          </div>
+        </div>
+      </article>
+      <article style="display:flex; flex-direction:column; border:1.5px solid #111;">
+        <div class="shot" style="height:250px; background:#f4f4f4;"><img src="../public/images/kakaot/direction-03.png" alt="" style="object-fit:contain; object-position:top;"></div>
+        <div style="padding:20px 22px 18px; display:flex; flex-direction:column; flex:1;">
+          <p class="k">PROJECT 03 · HOME IA</p>
+          <h3 style="margin-top:8px; font-size:28px; letter-spacing:-.04em;">카카오T 홈</h3>
+          <p style="margin-top:10px; font-size:15px; color:var(--mute); line-height:1.5;">택시로 학습된 인식을 확인한 뒤, 익숙한 진입점을 지키며 홈 구조를 비교.</p>
+          <div style="margin-top:auto; padding-top:14px;">
+            <p style="font-size:12px; font-weight:800; letter-spacing:.1em; background:#111; color:#fff; display:inline-block; padding:4px 8px;">내가 한 일</p>
+            <p style="margin-top:10px; font-size:15px; font-weight:700; line-height:1.45;">3인 공동 리서치 · 홈 IA 3안 설계 · 결합안 구체화 · 한계 명시</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 02 WITHBUDDY GOAL -->
+<section class="s">
+  <div class="spine" style="background:var(--wb);"></div>
+  <div style="padding: 36px 48px 32px 42px; height:100%; display:grid; grid-template-columns: 430px 1fr; gap: 22px;">
+    <div class="mine" style="display:flex; flex-direction:column;">
+      <p class="tag">내가 한 일 · DIRECT</p>
+      <h3>Product Designer 1인</h3>
+      <p style="margin-top:6px; color:rgba(255,255,255,.5); font-size:14px;">6인 팀 · 2026.03–07 · 구름 최우수상</p>
+      <ul>
+        <li>신입 필드 인터뷰 직접 설계·진행</li>
+        <li>User / Buyer 문제를 B2B 과제로 구조화</li>
+        <li>MyBuddy · Admin IA / 핵심 플로우</li>
+        <li>계정·문서·상태·Validation·예외 화면</li>
+        <li>입사일 등 정책을 화면 조건으로 번역</li>
+        <li>WDS · Screen ID · Handoff · QA 기준</li>
+      </ul>
+      <p class="not">하지 않은 일 · AI/RAG 모델 구현, 정답률·속도·비용 수치는 팀 공동 성과입니다. 기획 기여는 실패를 운영 가능한 상태로 남긴 구조입니다.</p>
+    </div>
+    <div style="display:flex; flex-direction:column; min-width:0;">
+      <div class="meta"><span>PROJECT 01 · WITHBUDDY</span><span class="pg">02 / 09</span></div>
+      <div style="margin-top:16px; display:flex; justify-content:space-between; align-items:center;">
+        <div class="stages"><b class="on">목표</b><b>과정</b><b>개선</b><b>결과</b></div>
+        <p class="k" style="color:var(--wb);">AI ONBOARDING SAAS</p>
+      </div>
+      <h2 class="h-lg" style="margin-top:18px;">반복 질문을 사람이 받지 않게 하고,<br>AI가 못한 질문은 다음 문서가 되게 한다.</h2>
+      <div style="margin-top:16px; display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+        <div style="background:#111; color:#fff; padding:20px 22px;">
+          <p class="k" style="color:rgba(255,255,255,.4);">문제 · 신입</p>
+          <p style="margin-top:10px; font-size:20px; font-weight:750; letter-spacing:-.03em; line-height:1.35;">SOP가 있어도 무슨 SOP를 봐야 하는지 몰라 사수에게 묻는다.</p>
+        </div>
+        <div style="background:#f3f3f1; padding:20px 22px; border:1.5px solid #111;">
+          <p class="k">문제 · 담당자</p>
+          <p style="margin-top:10px; font-size:20px; font-weight:750; letter-spacing:-.03em; line-height:1.35;">규정·복지 질문에 반복 답하며 본업이 끊긴다.</p>
+        </div>
+      </div>
+      <div class="shot" style="margin-top:14px; flex:1; min-height:0; border:1.5px solid #111;">
+        <img src="../public/images/withbuddy/01-product-overview.png" alt="MyBuddy 질문 화면" style="object-position:center 15%;">
+      </div>
+      <p style="margin-top:8px; font-size:13px; color:var(--mute); font-weight:600;">내가 설계한 신입 화면 · 첫 질문 부담을 낮추는 Quick Tap + 문서 근거 답변</p>
+    </div>
+  </div>
+</section>
+
+<!-- 03 WITHBUDDY PROCESS -->
+<section class="s">
+  <div class="spine" style="background:var(--wb);"></div>
+  <div style="padding: 36px 48px 32px 42px; height:100%; display:flex; flex-direction:column;">
+    <div class="meta"><span>PROJECT 01 · WITHBUDDY</span><span class="pg">03 / 09</span></div>
+    <div style="margin-top:14px; display:flex; justify-content:space-between; align-items:end;">
+      <div>
+        <div class="stages"><b>목표</b><b class="on">과정</b><b>개선</b><b>결과</b></div>
+        <h2 class="h-lg" style="margin-top:14px;">챗봇에서 끝내지 않고, 미답변이 문서가 되는 루프를 그렸습니다.</h2>
+      </div>
+      <p class="body" style="width:460px; font-size:16px;">파란 구간은 AI 응답, 검은 구간은 내가 제품 안에 넣은 운영 책임입니다.</p>
+    </div>
+    <div class="pipe" style="margin-top:20px;">
+      <div class="st" style="background:#e8f1ff;"><p class="n">STEP 01</p><p class="t">신입이 MyBuddy에 질문</p></div>
+      <div class="st" style="background:#e8f1ff;"><p class="n">STEP 02</p><p class="t">사내 문서 기반 AI 답변</p></div>
+      <div class="st" style="background:#e8f1ff;"><p class="n">STEP 03</p><p class="t">답변 불가 / 근거 부족</p></div>
+      <div class="st" style="background:#111; color:#fff;"><p class="n" style="opacity:.55;">STEP 04 · 내가 설계</p><p class="t">Admin에 미답변 축적</p></div>
+      <div class="st" style="background:#111; color:#fff;"><p class="n" style="opacity:.55;">STEP 05 · 내가 설계</p><p class="t">담당자가 문서 보강</p></div>
+      <div class="st" style="background:var(--y);"><p class="n">STEP 06 · 내가 설계</p><p class="t">이후 유사 질문에 반영</p></div>
+    </div>
+    <div style="margin-top:16px; display:grid; grid-template-columns: 1fr 1fr; gap:16px; flex:1; min-height:0;">
+      <div style="display:flex; flex-direction:column; min-height:0; border:1.5px solid #111;">
+        <div style="display:flex; justify-content:space-between; padding:12px 16px; background:#111; color:#fff; font-size:13px; font-weight:800; letter-spacing:.08em;"><span>내가 설계한 화면 · MYBUDDY</span><span style="color:var(--y);">신입</span></div>
+        <div class="shot" style="flex:1; min-height:0;"><img src="../public/images/withbuddy/01-product-overview.png" alt="" style="object-position:left center;"></div>
+        <p style="padding:12px 16px; font-size:14px; font-weight:650;">질문 실패를 채팅 밖으로 보내지 않음 · Source / No Result / Out of Scope를 상태로 구분</p>
+      </div>
+      <div style="display:flex; flex-direction:column; min-height:0; border:1.5px solid #111;">
+        <div style="display:flex; justify-content:space-between; padding:12px 16px; background:#111; color:#fff; font-size:13px; font-weight:800; letter-spacing:.08em;"><span>내가 설계한 화면 · ADMIN</span><span style="color:var(--y);">담당자</span></div>
+        <div class="shot" style="flex:1; min-height:0;"><img src="../public/images/withbuddy/withbuddy-admin-docs.png" alt="" style="object-position:top;"></div>
+        <p style="padding:12px 16px; font-size:14px; font-weight:650;">미답변을 보고 문서를 보강 · 문서 상태(등록·오류·중복)를 답변 근거와 연결</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 WITHBUDDY IMPROVE + RESULT -->
+<section class="s">
+  <div class="spine" style="background:var(--wb);"></div>
+  <div style="padding: 36px 48px 32px 42px; height:100%; display:flex; flex-direction:column;">
+    <div class="meta"><span>PROJECT 01 · WITHBUDDY</span><span class="pg">04 / 09</span></div>
+    <div style="margin-top:14px; display:flex; justify-content:space-between; align-items:end;">
+      <div>
+        <div class="stages"><b>목표</b><b>과정</b><b class="on">개선</b><b class="on">결과</b></div>
+        <h2 class="h-lg" style="margin-top:14px;">지켜야 할 건 남기고, 화면 방식만 바꿨습니다.</h2>
+      </div>
+      <p class="body" style="width:420px; font-size:16px;">개발 피드백과 정책 조건을 확인하며 입력 목적과 안내 타이밍을 재설계했습니다.</p>
+    </div>
+    <div style="margin-top:18px; display:grid; grid-template-columns: 1.25fr 0.75fr; gap:16px; flex:1; min-height:0;">
+      <div style="display:grid; grid-template-rows:1fr 1fr 1fr; gap:10px;">
+        <div style="display:grid; grid-template-columns: 88px 1fr 1fr; border:1.5px solid #111;">
+          <div style="background:var(--y); display:flex; align-items:center; justify-content:center; font-weight:900; writing-mode:horizontal-tb;">01</div>
+          <div style="padding:14px 16px; background:#f3f3f1;"><p class="k">AS-IS</p><p style="margin-top:6px; font-weight:700; font-size:16px; line-height:1.4;">AI가 답 못하면 채팅에서 종료. 담당자가 무엇을 모르는지 볼 수 없음.</p></div>
+          <div style="padding:14px 16px;"><p class="k">TO-BE · 내가 바꾼 것</p><p style="margin-top:6px; font-weight:700; font-size:16px; line-height:1.4;">미답변을 Admin에 쌓고, 문서 보강까지 한 루프로 연결.</p></div>
+        </div>
+        <div style="display:grid; grid-template-columns: 88px 1fr 1fr; border:1.5px solid #111;">
+          <div style="background:var(--y); display:flex; align-items:center; justify-content:center; font-weight:900;">02</div>
+          <div style="padding:14px 16px; background:#f3f3f1;"><p class="k">AS-IS</p><p style="margin-top:6px; font-weight:700; font-size:16px; line-height:1.4;">업로드 후 별도 Modal에서 부가정보 입력. 흐름이 끊김.</p></div>
+          <div style="padding:14px 16px;"><p class="k">TO-BE · 내가 바꾼 것</p><p style="margin-top:6px; font-weight:700; font-size:16px; line-height:1.4;">파일 아래 Inline 입력. 필수 정보는 유지하고 Modal만 제거.</p></div>
+        </div>
+        <div style="display:grid; grid-template-columns: 88px 1fr 1fr; border:1.5px solid #111;">
+          <div style="background:var(--y); display:flex; align-items:center; justify-content:center; font-weight:900;">03</div>
+          <div style="padding:14px 16px; background:#f3f3f1;"><p class="k">AS-IS</p><p style="margin-top:6px; font-weight:700; font-size:16px; line-height:1.4;">입사일 제약을 Tooltip/Toast로 행동 뒤에 알림.</p></div>
+          <div style="padding:14px 16px;"><p class="k">TO-BE · 내가 바꾼 것</p><p style="margin-top:6px; font-weight:700; font-size:16px; line-height:1.4;">캘린더 아래 가능 기간 상시 표시. 선택하는 순간에 정책이 보이게.</p></div>
+        </div>
+      </div>
+      <div style="display:grid; grid-template-rows: auto auto 1fr; gap:10px;">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+          <div style="border:1.5px solid #111; padding:18px 16px;"><p class="num">8.4</p><p style="margin-top:8px; font-weight:800;">사용 의향 / 10</p></div>
+          <div style="border:1.5px solid #111; padding:18px 16px;"><p class="num">7.4</p><p style="margin-top:8px; font-weight:800;">답변 신뢰 / 10</p></div>
+          <div style="border:1.5px solid #111; padding:18px 16px;"><p class="num">7.9</p><p style="margin-top:8px; font-weight:800;">Admin 유용 / 10</p></div>
+          <div style="background:#111; color:#fff; padding:18px 16px;"><p class="num" style="color:var(--y);">25%</p><p style="margin-top:8px; font-weight:800;">응답 실패 로그</p></div>
+        </div>
+        <div style="background:#111; color:#fff; padding:16px 18px;">
+          <p class="k" style="color:var(--y);">오픈테스트에서 내가 확인한 것</p>
+          <p style="margin-top:8px; font-size:15px; font-weight:650; line-height:1.5;">13명 · 같은 의도도 표현이 다르면 답이 달라짐 · 복합질문 누락 · 민감정보 거절 경로 부족 · 계정 생성 피드백 부재</p>
+        </div>
+        <div style="background:var(--y); padding:16px 18px;">
+          <p class="k">아직 확인하지 못한 것</p>
+          <p style="margin-top:8px; font-size:16px; font-weight:800; line-height:1.45;">실제 기업에서 담당자 응대가 줄었는지, 문서 보강이 지속되는지는 모릅니다. 제한 테스트의 한계를 결과에 포함했습니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 ARTIE GOAL -->
+<section class="s">
+  <div class="spine" style="background:var(--ar);"></div>
+  <div style="padding: 36px 48px 32px 42px; height:100%; display:grid; grid-template-columns: 430px 1fr; gap:22px;">
+    <div class="mine" style="display:flex; flex-direction:column;">
+      <p class="tag">내가 한 일 · LEAD</p>
+      <h3>Team Lead · 기획/UX</h3>
+      <p style="margin-top:6px; color:rgba(255,255,255,.5); font-size:14px;">5인 · 2025.07–08 · 멋사 중앙 해커톤</p>
+      <ul>
+        <li>서비스 목표와 4개 역할 구조 정의</li>
+        <li>IA · Viewer/Creator 핵심 플로우</li>
+        <li>취향 키워드 → 추천 → 상세 설계</li>
+        <li>창작자 조건설정 → 비교 → 예약 설계</li>
+        <li>주요 화면 UX/UI · 프로토타입</li>
+        <li>팀 일정·의사결정 리드</li>
+      </ul>
+      <p class="not">운영자·Admin은 조사 깊이가 같지 않습니다. 제품 연결을 위해 확장한 범위이며, 정량 수치는 원본이 불완전해 제외했습니다.</p>
+    </div>
+    <div style="display:flex; flex-direction:column; min-width:0;">
+      <div class="meta"><span>PROJECT 02 · ARTIE</span><span class="pg">05 / 09</span></div>
+      <div style="margin-top:16px; display:flex; justify-content:space-between; align-items:center;">
+        <div class="stages"><b class="on">목표</b><b>과정</b><b>개선</b><b>결과</b></div>
+        <p class="k" style="color:var(--ar);">AI EXHIBITION PLATFORM</p>
+      </div>
+      <h2 class="h-lg" style="margin-top:16px;">추천을 맞히는 마법이 아니라,<br>취향을 확인하고 고칠 수 있는 도구로.</h2>
+      <p class="body" style="margin-top:12px; max-width:820px;">전시는 취향이 강한 도메인입니다. 많이 보여주는 홈보다, 왜 이 전시가 앞에 있는지를 사용자가 읽고 수정할 수 있어야 한다고 봤습니다.</p>
+      <div class="shot" style="margin-top:14px; flex:1; min-height:0; border:1.5px solid #111;">
+        <img src="../public/images/artie/home-final.png" alt="Artie 홈" style="object-position:top;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 ARTIE PROCESS RESULT -->
+<section class="s">
+  <div class="spine" style="background:var(--ar);"></div>
+  <div style="padding: 36px 48px 32px 42px; height:100%; display:flex; flex-direction:column;">
+    <div class="meta"><span>PROJECT 02 · ARTIE</span><span class="pg">06 / 09</span></div>
+    <div style="margin-top:14px; display:flex; justify-content:space-between; align-items:end;">
+      <div>
+        <div class="stages"><b>목표</b><b class="on">과정</b><b class="on">개선</b><b class="on">결과</b></div>
+        <h2 class="h-lg" style="margin-top:14px;">역할이 다르면 플로우도 다르게 짰습니다.</h2>
+      </div>
+    </div>
+    <div style="margin-top:18px; display:grid; grid-template-columns: 1.15fr 0.85fr; gap:16px; flex:1; min-height:0;">
+      <div style="border:1.5px solid #111; display:flex; flex-direction:column; min-height:0;">
+        <div style="padding:14px 18px; background:var(--ar); color:#fff; display:flex; justify-content:space-between; align-items:center;">
+          <p style="font-weight:800; font-size:18px;">Viewer · 내가 설계한 발견 흐름</p>
+          <p style="font-size:13px; font-weight:800; letter-spacing:.08em;">취향 키워드 → 추천 → 상세</p>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; flex:1; min-height:0;">
+          <div class="shot contain" style="border-right:1px solid var(--line);"><img src="../public/images/artie/viewer-taste.png" alt=""></div>
+          <div class="shot contain"><img src="../public/images/artie/viewer-results.png" alt=""></div>
+        </div>
+        <p style="padding:12px 16px; font-size:15px; font-weight:650;">개선: 추천 결과보다 키워드를 먼저 보여 근거를 사용자가 통제하게 함.</p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:12px; min-height:0;">
+        <div style="border:1.5px solid #111; flex:1; min-height:0; display:flex; flex-direction:column;">
+          <div style="padding:14px 18px; background:#111; color:#fff; font-weight:800;">Creator · 내가 설계한 비교 흐름</div>
+          <div class="shot contain" style="flex:1; min-height:0;"><img src="../public/images/artie/creator-results.png" alt=""></div>
+          <p style="padding:12px 16px; font-size:15px; font-weight:650;">조건 설정 → 지도+카드 비교 → 상세 → 예약. 창작자에게 필요한 것은 추천이 아니라 비교.</p>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+          <div style="background:#111; color:#fff; padding:16px;">
+            <p class="k" style="color:rgba(255,255,255,.4);">결과 · 확정 범위</p>
+            <p style="margin-top:8px; font-size:20px; font-weight:800;">Viewer · Creator</p>
+            <p style="margin-top:6px; font-size:14px; color:rgba(255,255,255,.55);">조사 기록이 있는 핵심 과업</p>
+          </div>
+          <div style="border:1.5px solid #111; padding:16px;">
+            <p class="k">결과 · 확장 범위</p>
+            <p style="margin-top:8px; font-size:20px; font-weight:800;">Operator · Admin</p>
+            <p style="margin-top:6px; font-size:14px; color:var(--mute);">운영 검증은 충분하지 않음</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 KAKAO T GOAL -->
+<section class="s">
+  <div class="spine" style="background:var(--y);"></div>
+  <div style="padding: 36px 48px 32px 42px; height:100%; display:grid; grid-template-columns: 430px 1fr; gap:22px;">
+    <div class="mine" style="display:flex; flex-direction:column;">
+      <p class="tag">내가 한 일 · CO-OWNED</p>
+      <h3>리서치 · 설계 · 판단</h3>
+      <p style="margin-top:6px; color:rgba(255,255,255,.5); font-size:14px;">Product Designer 3인 · 역할을 나누지 않고 같이 진행</p>
+      <ul>
+        <li>Play Store 리뷰 100건 분석 참여</li>
+        <li>사용자 조사 문항·인사이트 도출</li>
+        <li>브랜드 인식 vs 홈 구조 가설 설정</li>
+        <li>홈 IA 3개 방향 화면 설계</li>
+        <li>2안+3안 결합 및 프로모션 재배치</li>
+        <li>확인한 것 / 못 한 것을 구분해 정리</li>
+      </ul>
+      <p class="not">단독 기여로 쪼개지 않았습니다. 조사·시안·의사결정을 3인이 같이 가져갔습니다.</p>
+    </div>
+    <div style="display:flex; flex-direction:column;">
+      <div class="meta"><span>PROJECT 03 · KAKAO T HOME</span><span class="pg">07 / 09</span></div>
+      <div style="margin-top:16px; display:flex; justify-content:space-between; align-items:center;">
+        <div class="stages"><b class="on">목표</b><b>과정</b><b>개선</b><b>결과</b></div>
+        <p class="k">MOBILE IA</p>
+      </div>
+      <h2 class="h-lg" style="margin-top:16px;">서비스를 많이 보여준다고<br>플랫폼이 되지 않습니다.</h2>
+      <p class="body" style="margin-top:10px;">리뷰만으로 원인을 확정하지 않았습니다. ‘카카오T = 택시’로 학습된 인식과 홈 구조 선호를 먼저 확인했습니다.</p>
+      <div style="margin-top:18px; display:grid; grid-template-columns: 1fr 1fr 1fr; gap:12px; flex:1;">
+        <div style="background:var(--y); padding:28px 24px; display:flex; flex-direction:column;">
+          <p class="k">브랜드 인식</p>
+          <p class="num" style="margin-top:18px; font-size:84px;">7/9</p>
+          <p style="margin-top:auto; font-size:18px; font-weight:800; line-height:1.4;">한 단어로 표현하면 ‘택시’. 이동은 2명.</p>
+        </div>
+        <div style="background:#111; color:#fff; padding:28px 24px; display:flex; flex-direction:column;">
+          <p class="k" style="color:rgba(255,255,255,.4);">시나리오</p>
+          <p class="num" style="margin-top:18px; font-size:84px; color:var(--y);">6/6</p>
+          <p style="margin-top:auto; font-size:18px; font-weight:800; line-height:1.4;">다른 탭이 열려도 전원 이동 탭으로 바꿔 택시 선택.</p>
+        </div>
+        <div style="border:1.5px solid #111; padding:28px 24px; display:flex; flex-direction:column;">
+          <p class="k">리뷰 100건</p>
+          <p style="margin-top:18px; font-size:42px; font-weight:800; letter-spacing:-.05em; line-height:1.15;">복잡 9%<br>광고 7%</p>
+          <p style="margin-top:auto; font-size:16px; font-weight:650; color:var(--mute); line-height:1.4;">불만의 존재만 확인. 원인으로 단정하지 않음.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 KAKAO T PROCESS RESULT -->
+<section class="s">
+  <div class="spine" style="background:var(--y);"></div>
+  <div style="padding: 32px 48px 28px 42px; height:100%; display:flex; flex-direction:column;">
+    <div class="meta"><span>PROJECT 03 · KAKAO T HOME</span><span class="pg">08 / 09</span></div>
+    <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:end;">
+      <div>
+        <div class="stages"><b>목표</b><b class="on">과정</b><b class="on">개선</b><b class="on">결과</b></div>
+        <h2 class="h-lg" style="margin-top:12px;">택시 진입점은 유지한 채, 홈을 세 방향으로 비교했습니다.</h2>
+      </div>
+    </div>
+    <div style="margin-top:14px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; flex:1; min-height:0;">
+      <div style="border:1.5px solid #111; display:flex; flex-direction:column; min-height:0;">
+        <div class="shot contain" style="flex:1; background:#f0f2f5; min-height:0;"><img src="../public/images/kakaot/direction-01.png" alt=""></div>
+        <div style="padding:12px 14px;"><p class="k">DIR 01</p><p style="margin-top:4px; font-weight:800; font-size:18px;">기존 구조 유지</p></div>
+      </div>
+      <div style="border:2.5px solid #111; display:flex; flex-direction:column; min-height:0; outline:4px solid var(--y); outline-offset:-4px;">
+        <div class="shot contain" style="flex:1; background:#f0f2f5; min-height:0;"><img src="../public/images/kakaot/direction-02.png" alt=""></div>
+        <div style="padding:12px 14px; background:var(--y);"><p class="k">DIR 02 · 채택 요소</p><p style="margin-top:4px; font-weight:800; font-size:18px;">프로모션 재배치 · 3D 아이콘</p></div>
+      </div>
+      <div style="border:2.5px solid #111; display:flex; flex-direction:column; min-height:0; outline:4px solid var(--y); outline-offset:-4px;">
+        <div class="shot contain" style="flex:1; background:#f0f2f5; min-height:0;"><img src="../public/images/kakaot/direction-03.png" alt=""></div>
+        <div style="padding:12px 14px; background:var(--y);"><p class="k">DIR 03 · 채택 요소</p><p style="margin-top:4px; font-weight:800; font-size:18px;">홈 재구성 · 연한 배경</p></div>
+      </div>
+    </div>
+    <div style="margin-top:12px; display:grid; grid-template-columns: 1.5fr 1fr; gap:12px;">
+      <div style="background:#111; color:#fff; padding:16px 20px;">
+        <p class="k" style="color:var(--y);">개선 · 내가 참여한 결합</p>
+        <p style="margin-top:8px; font-size:18px; font-weight:750; line-height:1.45;">2안의 아이콘 + 3안의 배경 → 프로모션을 오른쪽으로 분리 → 기존 띠 배너로 재구성. 과업 테스트를 하지 않아 최종안으로 확정하지 않음.</p>
+      </div>
+      <div style="border:1.5px solid #111; padding:16px 20px;">
+        <p class="k">결과에서 뺀 것</p>
+        <p style="margin-top:8px; font-size:16px; font-weight:700; line-height:1.45;">택시 탐색 시간 · 발견률 · 과업 성공률 · 프로모션 성과는 확인하지 못함.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 CLOSE : was 09+10, compressed to stay within 10 including... wait user said 표지 제외 10장 이내. Currently cover + 9 content if I stop at 08 + close as 09.
+
+Wait, I numbered 01-09. That's 9 content pages + cover. That's WITHIN 10 excluding cover. Good! Even better - 9 pages of content.
+
+But I had page 09 as close. Let me make 09 the Kakao Bank close with method baked in briefly. That's tighter and more visual.
+
+Currently I have:
+Cover
+01 index
+02-04 withbuddy
+05-06 artie
+07-08 kakaot
+09 close
+
+That's 9 content. Perfect, under 10.
+
+Make 09 visually strong - my method + 3 teams + contact. -->
+
+<section class="s" style="background:#0c0c0c; color:#fff;">
+  <div style="padding: 44px 56px 40px; height:100%; display:flex; flex-direction:column;">
+    <div class="meta" style="color:rgba(255,255,255,.4);"><span>KAKAOBANK · NEXT</span><span class="pg">09 / 09</span></div>
+    <h2 class="h-xl" style="margin-top:20px; color:#fff;">화면이 아니라 플로우·정책·한계를 같이 들고 가겠습니다.</h2>
+    <div style="margin-top:28px; display:grid; grid-template-columns:repeat(4,1fr); gap:10px;">
+      <div style="background:#161616; padding:22px 20px; border-top:4px solid var(--y);">
+        <p class="k" style="color:var(--y);">01 목표</p>
+        <p style="margin-top:12px; font-size:18px; font-weight:750; line-height:1.4;">사용자가 다시 사람에게 의존하는 지점부터 정의</p>
+      </div>
+      <div style="background:#161616; padding:22px 20px; border-top:4px solid #fff;">
+        <p class="k" style="color:rgba(255,255,255,.45);">02 과정</p>
+        <p style="margin-top:12px; font-size:18px; font-weight:750; line-height:1.4;">인터뷰·리뷰·로그를 같은 가설에 연결</p>
+      </div>
+      <div style="background:#161616; padding:22px 20px; border-top:4px solid #fff;">
+        <p class="k" style="color:rgba(255,255,255,.45);">03 개선</p>
+        <p style="margin-top:12px; font-size:18px; font-weight:750; line-height:1.4;">정책은 선택 순간에, 실패는 운영 루프에</p>
+      </div>
+      <div style="background:#161616; padding:22px 20px; border-top:4px solid #fff;">
+        <p class="k" style="color:rgba(255,255,255,.45);">04 결과</p>
+        <p style="margin-top:12px; font-size:18px; font-weight:750; line-height:1.4;">말한 숫자와 아직 모르는 범위를 같이 적음</p>
+      </div>
+    </div>
+    <div style="margin-top:16px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; flex:1;">
+      <div style="background:#fff; color:#111; padding:26px 24px; display:flex; flex-direction:column;">
+        <p style="background:var(--y); display:inline-block; font-weight:900; font-size:12px; letter-spacing:.1em; padding:4px 8px; width:max-content;">AI홈팀</p>
+        <p style="margin-top:16px; font-size:24px; font-weight:800; letter-spacing:-.03em; line-height:1.3;">홈은 발견의 면이자 습관의 면</p>
+        <p style="margin-top:12px; font-size:16px; color:var(--mute); line-height:1.5;">카카오T에서 본 것: 새 기능을 많이 넣어도 익숙한 과업의 진입점이 사라지면 확장은 복잡함으로 읽힘.</p>
+      </div>
+      <div style="background:#fff; color:#111; padding:26px 24px; display:flex; flex-direction:column;">
+        <p style="background:var(--y); display:inline-block; font-weight:900; font-size:12px; letter-spacing:.1em; padding:4px 8px; width:max-content;">수신서비스팀</p>
+        <p style="margin-top:16px; font-size:24px; font-weight:800; letter-spacing:-.03em; line-height:1.3;">정책은 에러 메시지가 아님</p>
+        <p style="margin-top:12px; font-size:16px; color:var(--mute); line-height:1.5;">입사일 제약을 선택 순간에 노출한 것처럼, 금리·한도·예외는 입력한 뒤가 아니라 결정하는 순간에.</p>
+      </div>
+      <div style="background:#fff; color:#111; padding:26px 24px; display:flex; flex-direction:column;">
+        <p style="background:var(--y); display:inline-block; font-weight:900; font-size:12px; letter-spacing:.1em; padding:4px 8px; width:max-content;">고객인증서비스팀</p>
+        <p style="margin-top:16px; font-size:24px; font-weight:800; letter-spacing:-.03em; line-height:1.3;">인증은 통과가 아니라 안심</p>
+        <p style="margin-top:12px; font-size:16px; color:var(--mute); line-height:1.5;">민감정보 거절만 하지 않고 이유와 다음 경로를 안내한 것처럼, 실패 상태를 방치하지 않는 플로우.</p>
+      </div>
+    </div>
+    <div style="margin-top:22px; display:flex; justify-content:space-between; align-items:end; border-top:1px solid rgba(255,255,255,.12); padding-top:20px;">
+      <div>
+        <p style="font-size:32px; font-weight:800;">박혜진</p>
+        <p style="margin-top:6px; color:rgba(255,255,255,.45);">xhkdm1116@naver.com · xhkdm1116@gmail.com</p>
+      </div>
+      <p style="text-align:right; color:rgba(255,255,255,.45); font-size:15px; line-height:1.6;">상명대학교 서울캠퍼스 · 2026.02 졸업<br>근무 시작 2026.11.02 · 학업 병행 없음 · 표지 제외 9장</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
